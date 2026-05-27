@@ -1,0 +1,16 @@
+# Ignore local video and torrent data
+*.torrent
+*.fastresume
+*.m3u8
+*.m2ts
+*.ts
+*.mp4
+*.mkv
+
+# Ignore Python caches
+__pycache__/
+*.py[cod]
+
+# If you create a local virtual environment later
+venv/
+.env
